@@ -1,0 +1,454 @@
+/* =========================================
+   APP.CSS - GABRIELA'S WORLD FINAL
+   ========================================= */
+   @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=VT323&display=swap');
+
+   /* --- HEADER "CENEFA SÓLIDA" --- */
+.main-header {
+  width: 100%;
+  text-align: center;
+  
+  /* 1. COLOR SÓLIDO (Rosa Bubblegum Pastel) */
+  background-color: #ffc8dd; 
+  
+  /* Espaciado interno para que el texto respire */
+  padding-top: 40px; 
+  padding-bottom: 10px; /* Un poco de espacio antes del encaje */
+  
+  /* Quitamos margen inferior aquí para que el encaje pegue exacto */
+  margin-bottom: 0; 
+  
+  /* Sombra suave debajo de todo el bloque para dar profundidad */
+  box-shadow: 0 4px 10px rgba(232, 215, 241, 0.4);
+  position: relative;
+}
+
+/* El título dentro de la franja rosa */
+.header-title {
+  font-family: 'VT323', monospace;
+  font-size: 5rem; 
+  margin: 0;
+  
+  /* 2. TEXTO BLANCO (Para que resalte sobre el rosa) */
+  color: #ffffff; 
+  
+  /* Sombra sólida en un tono rosa más oscuro para efecto 3D */
+  text-shadow: 4px 4px 0px #e0a6bb;
+  
+  -webkit-font-smoothing: none;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+}
+
+/* El encaje colgando abajo */
+.pixel-lace {
+  height: 20px; /* Altura de los dientitos */
+  width: 100%;
+  display: block;
+  
+  /* Fondo transparente porque aquí dibujamos los picos */
+  background-color: transparent;
+  
+  /* 3. PATRÓN DE PICOS (Mismo color #ffc8dd que el header) */
+  /* Esto crea triángulos apuntando hacia abajo */
+  background-image: 
+    linear-gradient(45deg, #ffc8dd 75%, transparent 75%),
+    linear-gradient(-45deg, #ffc8dd 75%, transparent 75%);
+    
+  background-size: 20px 20px; /* Tamaño del triángulo */
+  background-position: 0 0, 10px 0; /* Alineación para cerrar el zig-zag */
+  background-repeat: repeat-x;
+  
+  /* Empujamos el resto de la app hacia abajo */
+  margin-bottom: 50px; 
+  opacity: 1; /* Totalmente visible */
+}
+   
+   .header-title {
+     font-family: 'VT323', monospace;
+     font-size: 4.5rem; 
+     margin: 0;
+     /* Mismo estilo Sticker que el título de la libreta */
+     color: #a899a8; 
+     text-shadow: 4px 4px 0px #ffeaf2, 7px 7px 0px #ffffff;
+     -webkit-font-smoothing: none;
+     text-transform: uppercase;
+     letter-spacing: 4px;
+   }
+   
+   .pixel-lace {
+     height: 15px;
+     width: 100%;
+     margin-top: 15px;
+     opacity: 0.7;
+     /* Patrón de dientes de sierra (Encaje) */
+     background-image: 
+       linear-gradient(45deg, transparent 75%, #e6dcd3 75%),
+       linear-gradient(-45deg, transparent 75%, #e6dcd3 75%);
+     background-size: 20px 20px;
+     background-position: 0 0, 10px 0;
+     background-repeat: repeat-x;
+   }
+   
+   /* --- 2. LAYOUT ESCRITORIO --- */
+   .app-wrapper {
+     display: flex;
+     justify-content: center;
+     align-items: flex-start;
+     gap: 40px;
+     padding: 20px;
+     min-height: 100vh;
+     flex-wrap: wrap; /* Responsivo */
+   }
+   
+   /* --- 3. LA LIBRETA (Izquierda) --- */
+   .container {
+     width: 100%;
+     max-width: 400px;
+     padding: 35px;
+     
+     /* Papel rayado "Latte" */
+     background-color: #fffbf7; 
+     background-image: repeating-linear-gradient(transparent, transparent 29px, #e6dcd3 29px, #e6dcd3 30px);
+     background-attachment: local;
+   
+     border-radius: 25px; 
+     border: 2px solid #e6dcd3;
+     box-shadow: 0 0 0 6px #fff, 8px 8px 0px #e8d7f1;    
+       
+     font-family: 'VT323', monospace;
+     text-align: center;
+     color: #5d4037;
+     image-rendering: pixelated; 
+   }
+   
+   /* Título de la Libreta */
+   .title {
+     font-family: 'VT323', monospace;
+     font-size: 5rem;
+     margin-bottom: 10px;
+     margin-top: 0;
+     color: #a899a8; 
+     /* Efecto Sticker de Capas */
+     text-shadow: 4px 4px 0px #ffeaf2, 7px 7px 0px #ffffff;
+     -webkit-font-smoothing: none;
+   }
+   
+   /* --- 4. GATO Y BURBUJA --- */
+   .cat-display-area {
+     margin: 15px 0;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+   }
+   
+   .cat-image {
+     width: 100px; 
+     image-rendering: pixelated;
+   }
+   
+   .speech-bubble {
+     background: #fff;
+     border: 2px solid #e6dcd3; 
+     padding: 8px 18px;
+     border-radius: 20px; 
+     position: relative;
+     margin-bottom: 15px;
+     box-shadow: 4px 4px 0px #f2e8e4; 
+     font-size: 1.2rem;
+     color: #8d7966;
+     image-rendering: pixelated;
+   }
+   
+   .speech-bubble::after {
+     content: '';
+     position: absolute;
+     bottom: -10px;
+     left: 50%;
+     transform: translateX(-50%);
+     border-width: 10px 10px 0;
+     border-style: solid;
+     border-color: #e6dcd3 transparent transparent transparent;
+   }
+   
+   /* --- 5. BARRA DE PROGRESO (Bloques Pastel) --- */
+   .progress-section {
+     margin-bottom: 25px;
+     width: 100%;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+   }
+   
+   .progress-bar-border {
+     width: 100%;
+     height: 24px;
+     background: #fff;
+     border: 2px solid #e6dcd3;
+     border-radius: 12px;
+     overflow: hidden;
+     position: relative;
+     box-shadow: inset 2px 2px 4px rgba(0,0,0,0.05);
+   }
+   
+   .progress-bar-fill {
+     height: 100%;
+     display: block;
+     
+     /* Colores coincidentes con el título */
+     background-color: #ffeaf2; 
+     background-image: repeating-linear-gradient(
+       90deg, 
+       #ffffff,      /* Blanco */
+       #ffffff 6px, 
+       #ffeaf2 6px,  /* Rosa Nube */
+       #ffeaf2 12px
+     );
+     
+     background-size: 12px 100%; 
+     transition: width 0.5s ease-out;
+     image-rendering: pixelated;
+     border-right: 2px solid #fff; 
+   }
+   
+   .progress-text {
+     display: block;
+     margin-top: 8px;
+     font-family: 'VT323', monospace;
+     color: #cfa69d;
+     font-size: 1.3rem;
+     text-shadow: 1px 1px 0 #fff;
+   }
+   
+   /* --- 6. EL CALENDARIO (Derecha) --- */
+   .calendar-sidebar {
+     width: 100%;
+     max-width: 300px;
+     padding: 25px;
+     
+     /* Color Strawberry Milk + Puntos */
+     background-color: #fff5f8; 
+     background-image: radial-gradient(#eaddcf 1.5px, transparent 1.5px);
+     background-size: 20px 20px;
+     
+     border-radius: 20px;
+     border: 2px solid #e6dcd3;
+     box-shadow: 0 0 0 6px #fff, 8px 8px 0px #ffdbe7; 
+     
+     text-align: center;
+     position: relative;
+   }
+   
+   .calendar-spiral {
+     height: 15px;
+     width: 100%;
+     margin-bottom: 20px;
+     background-image: radial-gradient(circle, #e6dcd3 3px, transparent 4px);
+     background-size: 15px 15px;
+     background-position: center;
+     opacity: 0.6;
+   }
+   
+   .calendar-title {
+     font-family: 'VT323', monospace;
+     color: #a899a8;
+     font-size: 1.8rem;
+     margin-top: 0;
+     margin-bottom: 15px;
+     text-transform: uppercase;
+     letter-spacing: 2px;
+     text-shadow: 2px 2px 0 #ffeaf2;
+   }
+   
+   .calendar-grid {
+     display: grid;
+     grid-template-columns: repeat(7, 1fr);
+     gap: 6px;
+   }
+   
+   .calendar-day {
+     font-family: 'VT323', monospace;
+     font-size: 1rem;
+     height: 32px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     border-radius: 6px;
+     color: #d7c0ae; /* Color arena texto normal */
+     background: #fdfdfd;
+     border: 1px solid #f0e6e0;
+     transition: all 0.3s;
+   }
+   
+   .calendar-day.today {
+     border: 2px solid #a899a8;
+     font-weight: bold;
+   }
+   
+   /* Estilo cuando el día está completado */
+   .calendar-day.done {
+     background-color: #ffeaf2;
+     color: #a899a8;
+     border-color: #ffeaf2;
+     background-image: repeating-linear-gradient(45deg, transparent, transparent 2px, #ffffff 2px, #ffffff 4px);
+   }
+   
+   /* --- 7. INPUTS Y LISTA --- */
+   .input-group {
+     background: #ffffff;
+     padding: 8px 12px;
+     border-radius: 15px; 
+     border: 2px solid #e6dcd3;
+     display: flex;
+     gap: 10px;
+     margin-bottom: 25px;
+     box-shadow: inset 2px 2px 5px rgba(230, 220, 211, 0.2); 
+   }
+   
+   input {
+     flex-grow: 1;
+     border: none;
+     background: transparent;
+     font-family: 'VT323', monospace;
+     font-size: 1.4rem;
+     color: #5d4037;
+     outline: none;
+   }
+   input::placeholder { color: #d7c0ae; }
+   
+   button.add-btn {
+     background: #cfa69d;
+     border: none;
+     border-radius: 12px; 
+     padding: 5px 20px;
+     font-family: 'VT323', monospace;
+     font-size: 1.2rem;
+     color: #fff;
+     cursor: pointer;
+     box-shadow: 0 4px 0 #bca09a; 
+     transition: transform 0.1s;
+   }
+   
+   button.add-btn:active {
+     transform: translateY(4px);
+     box-shadow: none;
+   }
+   
+   ul {
+     list-style: none;
+     padding: 0;
+     text-align: left;
+     border-top: 2px solid #e6dcd3;
+     margin-top: 0;
+   }
+   
+   li {
+     padding: 12px 10px; 
+     font-size: 1.4rem;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     border-bottom: 1px solid rgba(230, 220, 211, 0.6); 
+     cursor: pointer;
+     transition: background 0.2s;
+   }
+   
+   li:hover { background-color: rgba(255, 255, 255, 0.6); }
+   
+   .task-content {
+     display: flex;
+     align-items: center;
+     gap: 15px; 
+     flex-grow: 1; 
+     text-align: left;
+   }
+   
+   .custom-checkbox {
+     min-width: 26px;
+     height: 26px;
+     border: 2px solid #e6dcd3;
+     border-radius: 6px;
+     background: #fff;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     padding: 0; 
+     overflow: hidden; 
+     transition: all 0.2s;
+   }
+   
+   .pixel-check-icon {
+     width: 100%;
+     height: 100%;
+     object-fit: cover;
+     image-rendering: pixelated;
+     opacity: 0.9;
+   }
+   
+   li.completed span {
+     text-decoration: line-through;
+     color: #d7c0ae;
+     opacity: 0.8;
+   }
+   
+   .delete-btn {
+     background: transparent;
+     border: none;
+     color: #cfa69d;
+     font-family: 'VT323';
+     font-size: 1.2rem;
+     cursor: pointer;
+     opacity: 0.6;
+     margin-left: 10px;
+   }
+   .delete-btn:hover { opacity: 1; }
+   /* --- BOTÓN DE SONIDO FLOTANTE --- */
+.sound-toggle-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px; /* Esquina inferior derecha */
+  z-index: 100;
+  
+  width: 45px;
+  height: 45px;
+  
+  background-color: #fff;
+  border: 2px solid #cca0b1;
+  border-radius: 50%; /* Redondo */
+  
+  font-family: 'VT323', monospace;
+  font-size: 1.5rem;
+  color: #cca0b1;
+  
+  cursor: pointer;
+  
+  /* Sombra Pixel Coquette */
+  box-shadow: 2px 2px 0px #e8c0d0;
+  transition: all 0.2s;
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 3px; /* Ajuste visual del texto */
+}
+
+/* Efecto Hover */
+.sound-toggle-btn:hover {
+  transform: scale(1.1);
+  background-color: #fff0f5;
+}
+
+/* Estado Encendido (Animación suave) */
+.sound-toggle-btn.on {
+  background-color: #fce7f3;
+  color: #d889a7;
+  border-color: #d889a7;
+  box-shadow: 2px 2px 0px #d889a7;
+}
+
+/* Estado Apagado */
+.sound-toggle-btn.off {
+  color: #ccc;
+  border-color: #ddd;
+  box-shadow: 2px 2px 0px #eee;
+}

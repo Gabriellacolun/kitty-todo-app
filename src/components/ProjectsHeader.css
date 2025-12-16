@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+
+/* CONTENEDOR PRINCIPAL */
+.full-width-header-container {
+  width: 100%;
+  /* Altura controlada automáticamente por el contenido (padding reducido) */
+  background-color: #fce7f3; 
+  position: relative;
+  
+  /* MENOS ALTURA: Reducimos padding para que no se vea tan "gordo" */
+  padding-top: 25px; 
+  padding-bottom: 5px; 
+  
+  /* IMPORTANTE: Margen abajo para que la libreta no tape el encaje */
+  margin-bottom: 40px; 
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  
+  /* Sombra suave */
+  box-shadow: 0 4px 10px rgba(232, 192, 208, 0.3);
+  z-index: 50; /* Asegura que esté por encima de todo */
+}
+
+/* EL MOÑO (Ajustado para el nuevo tamaño) */
+.floating-bow {
+  position: absolute;
+  top: -12px; /* Sobresale un poquito hacia arriba */
+  z-index: 60;
+  filter: drop-shadow(0 2px 2px rgba(0,0,0,0.1));
+  transform: scale(0.9); /* Un pelín más pequeño */
+}
+
+.header-content-wrapper {
+  text-align: center;
+  z-index: 55;
+  /* Quitamos margen extra */
+  line-height: 1;
+}
+
+/* SUBTÍTULO */
+.pixel-subtitle {
+  font-family: 'VT323', monospace;
+  font-size: 1.2rem;
+  color: #bd8e95; 
+  margin: 0;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  opacity: 0.9;
+}
+
+/* TÍTULO PRINCIPAL (Tamaño ajustado) */
+.pixel-main-title {
+  font-family: 'VT323', monospace;
+  
+  /* MENOS ANCHO: Bajamos de 5.5rem a 4.2rem */
+  font-size: 4.2rem; 
+  
+  line-height: 0.9; /* Letras más pegaditas verticalmente */
+  margin: 0;
+  color: #cca0b1; 
+  
+  /* Efecto Sticker nítido */
+  text-shadow: 
+    2px 2px 0px #fff, 
+    4px 4px 0px #fbcfe8;
+    
+  -webkit-font-smoothing: none;
+  font-weight: normal;
+}
+
+/* EL ENCAJE (LACE) CORRECTO */
+.pixel-lace-border {
+  width: 100%;
+  height: 20px; /* Altura de los picos */
+  position: absolute;
+  
+  /* Lo empujamos hacia afuera del contenedor rosa */
+  bottom: -20px; 
+  left: 0;
+  
+  /* Patrón de dientes de sierra apuntando hacia abajo */
+  background-image: 
+    linear-gradient(45deg, #fce7f3 75%, transparent 75%),
+    linear-gradient(-45deg, #fce7f3 75%, transparent 75%);
+    
+  background-size: 20px 20px; /* Tamaño del triángulo */
+  background-position: 0 0, 10px 0; /* Alineación perfecta */
+  background-repeat: repeat-x;
+  
+  z-index: 50; /* Mismo nivel que el header */
+  /* Quitamos cualquier color de fondo sólido para que sea transparente entre dientes */
+  background-color: transparent; 
+}

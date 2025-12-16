@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+  
+  /* 1. Fondo base: Rosa pálido espejo */
+  background-color: #fff0f5; 
+  
+  /* 2. LUNARES SÓLIDOS (Sin difuminar) */
+  /* El truco: Ponemos el mismo porcentaje (22%) en ambos lados.
+     Esto crea un corte de navaja, súper nítido. */
+  background-image: 
+    /* Punto Blanco Puro */
+    radial-gradient(#ffffff 22%, transparent 22%),
+    
+    /* Punto Lila Pastel SÓLIDO (Color #eaddf0) */
+    /* Usamos un lila muy clarito sólido, en vez de un morado transparente */
+    radial-gradient(#eaddf0 22%, transparent 22%);
+    
+  /* 3. Posición */
+  background-position: 0 0, 15px 15px;
+  
+  /* 4. Tamaño pequeño para que se vea delicado */
+  background-size: 30px 30px;
+  
+  /* Forzamos el renderizado pixelado */
+  image-rendering: pixelated; 
+  font-family: monospace;
+}
