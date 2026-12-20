@@ -2,6 +2,8 @@
 
 Gestor de tareas web con retroalimentación visual y sonora: completar tareas hace avanzar una barra de progreso, cambia el estado del personaje y registra los días completados en un calendario de constancia.
 
+**Demo en vivo:** [kitty-todo-app.vercel.app](https://kitty-todo-app.vercel.app)
+
 ## Funcionalidades
 
 - Crear, completar y eliminar tareas.
