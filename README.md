@@ -4,7 +4,7 @@ Gestor de tareas web con retroalimentación visual y sonora: completar tareas ha
 
 **Demo en vivo:** [kitty-todo-app.vercel.app](https://kitty-todo-app.vercel.app)
 
-![Captura de kitty-todo-app](https://s0.wp.com/mshots/v1/https%3A%2F%2Fkitty-todo-app.vercel.app?w=1200)
+![Captura](docs/kitty-screenshot.png)
 
 ## Funcionalidades
 
